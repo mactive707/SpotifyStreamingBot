@@ -1,0 +1,10 @@
+# Used by .github/workflows/python-package-conda.yml, which runs:
+#   conda env update --file environment.yml --name base
+# The job pins Python 3.10 with setup-python, so this file does not pin a Python
+# version. The "name" key would be ignored because the workflow passes --name base.
+channels:
+  - defaults
+dependencies:
+  - pip
+  - pip:
+      - -r requirements.txt
